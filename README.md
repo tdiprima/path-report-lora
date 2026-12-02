@@ -1,7 +1,10 @@
 # Fine-tune a small LLM to read pathology reports
 
-A practice project. It teaches a small open model one narrow job:
-read a pathology report, reply with clean JSON.
+> [!IMPORTANT]
+> This repository is a personal playground for experimentation and learning.
+> No guarantees are made regarding stability, maintenance, or support.
+
+It teaches a small open model one job: read a pathology report, reply with clean JSON.
 
 **In:**
 
